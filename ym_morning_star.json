@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "item": "projecte:ym_hammer"
+    },
+    "2": {
+      "item": "projecte:ym_pick"
+    },
+    "3": {
+      "item": "projecte:ym_shovel"
+    },
+    "R": {
+      "item": "projecte:yellow_matter"
+    }
+  },
+  "pattern": [
+    "123",
+    "RRR",
+    "RRR"
+  ],
+  "result": {
+    "item": "projecte:ym_morning_star"
+  },
+  "show_notification": true
+}

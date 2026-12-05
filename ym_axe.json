@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "projecte:rm_axe"
+    },
+    "M": {
+      "item": "projecte:red_matter"
+    },
+    "R": {
+      "item": "projecte:yellow_matter"
+    }
+  },
+  "pattern": [
+    "RR",
+    "RA",
+    " M"
+  ],
+  "result": {
+    "item": "projecte:ym_axe"
+  },
+  "show_notification": true
+}

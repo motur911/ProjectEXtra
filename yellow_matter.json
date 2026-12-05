@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "projecte:red_matter",
+  "key": {
+    "A": {
+      "item": "projecte:aeternalis_fuel_block"
+    },
+    "D": {
+      "item": "projecte:red_matter"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "DDD",
+    "AAA"
+  ],
+  "result": {
+    "item": "projecte:yellow_matter"
+  },
+  "show_notification": true
+}

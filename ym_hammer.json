@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "projecte:rm_hammer"
+    },
+    "M": {
+      "item": "projecte:red_matter"
+    },
+    "R": {
+      "item": "projecte:yellow_matter"
+    }
+  },
+  "pattern": [
+    "RMR",
+    " H ",
+    " M "
+  ],
+  "result": {
+    "item": "projecte:ym_hammer"
+  },
+  "show_notification": true
+}

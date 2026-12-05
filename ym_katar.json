@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "item": "projecte:ym_shears"
+    },
+    "2": {
+      "item": "projecte:ym_axe"
+    },
+    "3": {
+      "item": "projecte:ym_sword"
+    },
+    "4": {
+      "item": "projecte:ym_hoe"
+    },
+    "R": {
+      "item": "projecte:yellow_matter"
+    }
+  },
+  "pattern": [
+    "123",
+    "4RR",
+    "RRR"
+  ],
+  "result": {
+    "item": "projecte:ym_katar"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": {
+      "item": "projecte:red_matter"
+    },
+    "R": {
+      "item": "projecte:yellow_matter"
+    },
+    "S": {
+      "item": "projecte:rm_shovel"
+    }
+  },
+  "pattern": [
+    "R",
+    "S",
+    "M"
+  ],
+  "result": {
+    "item": "projecte:ym_shovel"
+  },
+  "show_notification": true
+}

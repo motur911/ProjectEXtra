@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "projecte:rm_hoe"
+    },
+    "M": {
+      "item": "projecte:red_matter"
+    },
+    "R": {
+      "item": "projecte:yellow_matter"
+    }
+  },
+  "pattern": [
+    "RR",
+    " H",
+    " M"
+  ],
+  "result": {
+    "item": "projecte:ym_hoe"
+  },
+  "show_notification": true
+}
