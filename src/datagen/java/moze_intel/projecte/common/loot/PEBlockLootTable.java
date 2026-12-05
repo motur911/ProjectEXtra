@@ -32,6 +32,7 @@ public class PEBlockLootTable extends BlockLootSubProvider {
 				PEBlocks.DARK_MATTER_PEDESTAL.getSecondary(),
 				PEBlocks.RED_MATTER.getSecondary(),
 				PEBlocks.RED_MATTER_FURNACE.getSecondary(),
+				PEBlocks.YELLOW_MATTER.getSecondary(),
 				PEBlocks.RELAY.getSecondary(),
 				PEBlocks.RELAY_MK2.getSecondary(),
 				PEBlocks.RELAY_MK3.getSecondary()
@@ -55,6 +56,7 @@ public class PEBlockLootTable extends BlockLootSubProvider {
 		dropSelf(PEBlocks.MOBIUS_FUEL.getBlock());
 		dropSelf(PEBlocks.RED_MATTER.getBlock());
 		dropSelf(PEBlocks.RED_MATTER_FURNACE.getBlock());
+		dropSelf(PEBlocks.YELLOW_MATTER.getBlock());
 		dropSelf(PEBlocks.RELAY.getBlock());
 		dropSelf(PEBlocks.RELAY_MK2.getBlock());
 		dropSelf(PEBlocks.RELAY_MK3.getBlock());

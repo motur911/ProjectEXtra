@@ -127,6 +127,7 @@ public class PETags {
 
 		public static final TagKey<Block> NEEDS_DARK_MATTER_TOOL = tag("needs_dark_matter_tool");
 		public static final TagKey<Block> NEEDS_RED_MATTER_TOOL = tag("needs_red_matter_tool");
+		public static final TagKey<Block> NEEDS_YELLOW_MATTER_TOOL = tag("needs_yellow_matter_tool");
 
 		public static final TagKey<Block> MINEABLE_WITH_PE_KATAR = tag("mineable/katar");
 		public static final TagKey<Block> MINEABLE_WITH_PE_HAMMER = tag("mineable/hammer");

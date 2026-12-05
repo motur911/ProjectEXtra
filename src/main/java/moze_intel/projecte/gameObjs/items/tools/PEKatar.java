@@ -42,6 +42,8 @@ import net.minecraftforge.common.ToolAction;
 import net.minecraftforge.common.ToolActions;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
+import net.minecraft.world.item.enchantment.Enchantment;
+
 
 public class PEKatar extends PETool implements IItemMode, IExtraFunction {
 
@@ -54,10 +56,20 @@ public class PEKatar extends PETool implements IItemMode, IExtraFunction {
 		addItemCapability(ModeChangerItemCapabilityWrapper::new);
 		addItemCapability(ExtraFunctionItemCapabilityWrapper::new);
 	}
+	
+	@Override
+	public boolean isEnchantable(@NotNull ItemStack stack) {
+		return true;
+	}
 
 	@Override
 	public ILangEntry[] getModeLangEntries() {
 		return modeDesc;
+	}
+	
+	@Override
+	public int getEnchantmentValue() {
+		return 17;
 	}
 
 	@Override

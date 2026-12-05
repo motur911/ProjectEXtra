@@ -49,17 +49,7 @@ public class PEPickaxe extends PickaxeItem implements IItemCharge, IItemMode, IB
 
 	@Override
 	public boolean isEnchantable(@NotNull ItemStack stack) {
-		return false;
-	}
-
-	@Override
-	public boolean isBookEnchantable(ItemStack stack, ItemStack book) {
-		return false;
-	}
-
-	@Override
-	public boolean canApplyAtEnchantingTable(ItemStack stack, Enchantment enchantment) {
-		return false;
+		return true;
 	}
 
 	@Override
@@ -70,6 +60,11 @@ public class PEPickaxe extends PickaxeItem implements IItemCharge, IItemMode, IB
 	@Override
 	public boolean isBarVisible(@NotNull ItemStack stack) {
 		return true;
+	}
+	
+	@Override
+	public int getEnchantmentValue() {
+		return 17;
 	}
 
 	@Override

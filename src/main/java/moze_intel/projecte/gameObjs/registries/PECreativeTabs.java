@@ -34,11 +34,13 @@ public class PECreativeTabs {
 				output.accept(PEItems.AETERNALIS_FUEL);
 				output.accept(PEItems.DARK_MATTER);
 				output.accept(PEItems.RED_MATTER);
+				output.accept(PEItems.YELLOW_MATTER);
 				output.accept(PEBlocks.ALCHEMICAL_COAL);
 				output.accept(PEBlocks.MOBIUS_FUEL);
 				output.accept(PEBlocks.AETERNALIS_FUEL);
 				output.accept(PEBlocks.DARK_MATTER);
 				output.accept(PEBlocks.RED_MATTER);
+				output.accept(PEBlocks.YELLOW_MATTER);
 
 				output.accept(PEItems.KLEIN_STAR_EIN);
 				output.accept(PEItems.KLEIN_STAR_ZWEI);
@@ -64,6 +66,16 @@ public class PECreativeTabs {
 				output.accept(PEItems.RED_MATTER_MORNING_STAR);
 				output.accept(PEItems.RED_MATTER_SWORD);
 				output.accept(PEItems.RED_MATTER_KATAR);
+				
+				output.accept(PEItems.YELLOW_MATTER_PICKAXE);
+				output.accept(PEItems.YELLOW_MATTER_AXE);
+				output.accept(PEItems.YELLOW_MATTER_SHOVEL);
+				output.accept(PEItems.YELLOW_MATTER_HOE);
+				output.accept(PEItems.YELLOW_MATTER_SHEARS);
+				output.accept(PEItems.YELLOW_MATTER_HAMMER);
+				output.accept(PEItems.YELLOW_MATTER_MORNING_STAR);
+				output.accept(PEItems.YELLOW_MATTER_SWORD);
+				output.accept(PEItems.YELLOW_MATTER_KATAR);
 
 				addArmor(output::accept);
 

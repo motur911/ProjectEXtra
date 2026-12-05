@@ -69,10 +69,10 @@ public abstract class GemArmorBase extends PEArmor {
 				case HELMET -> 3;
 			};
 		}
-
+		
 		@Override
 		public int getEnchantmentValue() {
-			return 0;
+			return 24;
 		}
 
 		@NotNull

@@ -55,22 +55,17 @@ public class PESword extends SwordItem implements IExtraFunction, IItemCharge, I
 
 	@Override
 	public boolean isEnchantable(@NotNull ItemStack stack) {
-		return false;
-	}
-
-	@Override
-	public boolean isBookEnchantable(ItemStack stack, ItemStack book) {
-		return false;
-	}
-
-	@Override
-	public boolean canApplyAtEnchantingTable(ItemStack stack, Enchantment enchantment) {
-		return false;
+		return true;
 	}
 
 	@Override
 	public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, T entity, Consumer<T> onBroken) {
 		return 0;
+	}
+	
+	@Override
+	public int getEnchantmentValue() {
+		return 17;
 	}
 
 	@Override

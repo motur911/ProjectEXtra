@@ -63,7 +63,7 @@ public class RMArmor extends PEArmor {
 
 		@Override
 		public int getEnchantmentValue() {
-			return 0;
+			return 20;
 		}
 
 		@NotNull

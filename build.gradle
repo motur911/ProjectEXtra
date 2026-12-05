@@ -69,6 +69,9 @@ configurations { configContainer ->
         implementationConfig.extendsFrom libraryConfig
         libraryConfigs.add(libraryConfig)
     }
+configurations {
+	   apiImplementation.extendsFrom(minecraft)
+	}
     //Make sure all our sub source set stuff extends the proper base methods so that
     // they can see all the dependencies we have in dependencies including forge
     extendConfigurations(implementation, apiImplementation, testImplementation, datagenImplementation)

@@ -1,0 +1,2360 @@
+[10:13:22] [main/INFO]: Writing debug log file accesstransform.log
+[10:13:22] [main/INFO]: Access Transformer processor running version 8.0.7+8.0.7+master.43473d43
+[10:13:22] [main/INFO]: Command line arguments [--inJar, /home/void/ProjectE-MOTUR911/build/fg_cache/net/neoforged/forge/1.20.1-47.1.76/forge-1.20.1-47.1.76-injected.jar, --outJar, /home/void/ProjectE-MOTUR911/build/fg_cache/net/neoforged/forge/1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1.jar, --logFile, accesstransform.log, --atFile, /home/void/ProjectE-MOTUR911/src/main/resources/META-INF/accesstransformer.cfg, --atFile, /home/void/ProjectE-MOTUR911/build/_atJar_4/parent_at.cfg]
+[10:13:22] [main/INFO]: Reading from /home/void/ProjectE-MOTUR911/build/fg_cache/net/neoforged/forge/1.20.1-47.1.76/forge-1.20.1-47.1.76-injected.jar
+[10:13:22] [main/INFO]: Writing to /home/void/ProjectE-MOTUR911/build/fg_cache/net/neoforged/forge/1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1.jar
+[10:13:22] [main/INFO]: Transformer file /home/void/ProjectE-MOTUR911/src/main/resources/META-INF/accesstransformer.cfg
+[10:13:22] [main/INFO]: Transformer file /home/void/ProjectE-MOTUR911/build/_atJar_4/parent_at.cfg
+[10:13:22] [main/WARN]: Found existing output jar /home/void/ProjectE-MOTUR911/build/fg_cache/net/neoforged/forge/1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1.jar, overwriting
+[10:13:29] [main/INFO]: JAR transformation complete /home/void/ProjectE-MOTUR911/build/fg_cache/net/neoforged/forge/1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.1.76_mapped_parchment_2023.09.03-1.20.1.jar
+Creating SRG -> MCP TSRG
+> Task :clean
+
+> Task :compileApiJava FAILED
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:12: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:13: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.CapabilityManager;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:14: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.CapabilityToken;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:24: error: cannot find symbol
+	public static final Capability<IEmcStorage> EMC_STORAGE_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/block_entity/IEmcStorage.java:3: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:29: error: cannot find symbol
+	public static final Capability<IAlchBagProvider> ALCH_BAG_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:3: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:4: error: package net.minecraft.server.level does not exist
+import net.minecraft.server.level.ServerPlayer;
+                                 ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:5: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.DyeColor;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:6: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:7: error: package net.minecraftforge.common.util does not exist
+import net.minecraftforge.common.util.INBTSerializable;
+                                     ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:8: error: package net.minecraftforge.items does not exist
+import net.minecraftforge.items.IItemHandler;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:18: error: cannot find symbol
+public interface IAlchBagProvider extends INBTSerializable<CompoundTag> {
+                                          ^
+  symbol: class INBTSerializable
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:18: error: cannot find symbol
+public interface IAlchBagProvider extends INBTSerializable<CompoundTag> {
+                                                           ^
+  symbol: class CompoundTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:34: error: cannot find symbol
+	public static final Capability<IKnowledgeProvider> KNOWLEDGE_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:8: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:9: error: package net.minecraft.server.level does not exist
+import net.minecraft.server.level.ServerPlayer;
+                                 ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:10: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:11: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:12: error: package net.minecraftforge.common.util does not exist
+import net.minecraftforge.common.util.INBTSerializable;
+                                     ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:13: error: package net.minecraftforge.items does not exist
+import net.minecraftforge.items.IItemHandler;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:21: error: cannot find symbol
+public interface IKnowledgeProvider extends INBTSerializable<CompoundTag> {
+                                            ^
+  symbol: class INBTSerializable
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:21: error: cannot find symbol
+public interface IKnowledgeProvider extends INBTSerializable<CompoundTag> {
+                                                             ^
+  symbol: class CompoundTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:39: error: cannot find symbol
+	public static final Capability<IAlchBagItem> ALCH_BAG_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchBagItem.java:3: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchBagItem.java:4: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchBagItem.java:5: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchBagItem.java:6: error: package net.minecraftforge.items does not exist
+import net.minecraftforge.items.IItemHandler;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:44: error: cannot find symbol
+	public static final Capability<IAlchChestItem> ALCH_CHEST_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchChestItem.java:3: error: package net.minecraft.core does not exist
+import net.minecraft.core.BlockPos;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchChestItem.java:4: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchChestItem.java:5: error: package net.minecraft.world.level does not exist
+import net.minecraft.world.level.Level;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchChestItem.java:6: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:49: error: cannot find symbol
+	public static final Capability<IExtraFunction> EXTRA_FUNCTION_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IExtraFunction.java:3: error: package net.minecraft.world does not exist
+import net.minecraft.world.InteractionHand;
+                          ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IExtraFunction.java:4: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IExtraFunction.java:5: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IExtraFunction.java:6: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:54: error: cannot find symbol
+	public static final Capability<IItemCharge> CHARGE_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:4: error: package net.minecraft.sounds does not exist
+import net.minecraft.sounds.SoundSource;
+                           ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:5: error: package net.minecraft.world does not exist
+import net.minecraft.world.InteractionHand;
+                          ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:6: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:7: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:8: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:59: error: cannot find symbol
+	public static final Capability<IItemEmcHolder> EMC_HOLDER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemEmcHolder.java:4: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemEmcHolder.java:5: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:64: error: cannot find symbol
+	public static final Capability<IModeChanger> MODE_CHANGER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:3: error: package net.minecraft.world does not exist
+import net.minecraft.world.InteractionHand;
+                          ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:4: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:5: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:6: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:69: error: cannot find symbol
+	public static final Capability<IPedestalItem> PEDESTAL_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:5: error: package net.minecraft.core does not exist
+import net.minecraft.core.BlockPos;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:6: error: package net.minecraft.network.chat does not exist
+import net.minecraft.network.chat.Component;
+                                 ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:7: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:8: error: package net.minecraft.world.level does not exist
+import net.minecraft.world.level.Level;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:9: error: package net.minecraft.world.level.block.entity does not exist
+import net.minecraft.world.level.block.entity.BlockEntity;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:10: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:74: error: cannot find symbol
+	public static final Capability<IProjectileShooter> PROJECTILE_SHOOTER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                    ^
+  symbol:   class Capability
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IProjectileShooter.java:3: error: package net.minecraft.world does not exist
+import net.minecraft.world.InteractionHand;
+                          ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IProjectileShooter.java:4: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IProjectileShooter.java:5: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IProjectileShooter.java:6: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IProjectileShooter.java:28: error: cannot find symbol
+	boolean shootProjectile(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand);
+	                                 ^
+  symbol:   class Player
+  location: interface IProjectileShooter
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IProjectileShooter.java:28: error: cannot find symbol
+	boolean shootProjectile(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand);
+	                                                         ^
+  symbol:   class ItemStack
+  location: interface IProjectileShooter
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IProjectileShooter.java:28: error: cannot find symbol
+	boolean shootProjectile(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand);
+	                                                                                    ^
+  symbol:   class InteractionHand
+  location: interface IProjectileShooter
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:28: error: cannot find symbol
+	<PEDESTAL extends BlockEntity & IDMPedestal> boolean updateInPedestal(@NotNull ItemStack stack, @NotNull Level level, @NotNull BlockPos pos, @NotNull PEDESTAL pedestal);
+	                  ^
+  symbol:   class BlockEntity
+  location: interface IPedestalItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/IDMPedestal.java:3: error: package net.minecraft.world.phys does not exist
+import net.minecraft.world.phys.AABB;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:28: error: cannot find symbol
+	<PEDESTAL extends BlockEntity & IDMPedestal> boolean updateInPedestal(@NotNull ItemStack stack, @NotNull Level level, @NotNull BlockPos pos, @NotNull PEDESTAL pedestal);
+	                                                                               ^
+  symbol:   class ItemStack
+  location: interface IPedestalItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:28: error: cannot find symbol
+	<PEDESTAL extends BlockEntity & IDMPedestal> boolean updateInPedestal(@NotNull ItemStack stack, @NotNull Level level, @NotNull BlockPos pos, @NotNull PEDESTAL pedestal);
+	                                                                                                         ^
+  symbol:   class Level
+  location: interface IPedestalItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:28: error: cannot find symbol
+	<PEDESTAL extends BlockEntity & IDMPedestal> boolean updateInPedestal(@NotNull ItemStack stack, @NotNull Level level, @NotNull BlockPos pos, @NotNull PEDESTAL pedestal);
+	                                                                                                                               ^
+  symbol:   class BlockPos
+  location: interface IPedestalItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IPedestalItem.java:35: error: cannot find symbol
+	List<Component> getPedestalDescription();
+	     ^
+  symbol:   class Component
+  location: interface IPedestalItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/IDMPedestal.java:25: error: cannot find symbol
+	AABB getEffectBounds();
+	^
+  symbol:   class AABB
+  location: interface IDMPedestal
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:26: error: cannot find symbol
+	byte getMode(@NotNull ItemStack stack);
+	                      ^
+  symbol:   class ItemStack
+  location: interface IModeChanger
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:37: error: cannot find symbol
+	boolean changeMode(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand);
+	                            ^
+  symbol:   class Player
+  location: interface IModeChanger
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:37: error: cannot find symbol
+	boolean changeMode(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand);
+	                                                    ^
+  symbol:   class ItemStack
+  location: interface IModeChanger
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IModeChanger.java:37: error: cannot find symbol
+	boolean changeMode(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand);
+	                                                                               ^
+  symbol:   class InteractionHand
+  location: interface IModeChanger
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemEmcHolder.java:29: error: cannot find symbol
+	long insertEmc(@NotNull ItemStack stack, long toInsert, EmcAction action);
+	                        ^
+  symbol:   class ItemStack
+  location: interface IItemEmcHolder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemEmcHolder.java:40: error: cannot find symbol
+	long extractEmc(@NotNull ItemStack stack, long toExtract, EmcAction action);
+	                         ^
+  symbol:   class ItemStack
+  location: interface IItemEmcHolder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemEmcHolder.java:50: error: cannot find symbol
+	long getStoredEmc(@NotNull ItemStack stack);
+	                           ^
+  symbol:   class ItemStack
+  location: interface IItemEmcHolder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemEmcHolder.java:62: error: cannot find symbol
+	long getMaximumEmc(@NotNull ItemStack stack);
+	                            ^
+  symbol:   class ItemStack
+  location: interface IItemEmcHolder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemEmcHolder.java:72: error: cannot find symbol
+	default long getNeededEmc(@NotNull ItemStack stack) {
+	                                   ^
+  symbol:   class ItemStack
+  location: interface IItemEmcHolder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:23: error: cannot find symbol
+	int getNumCharges(@NotNull ItemStack stack);
+	                           ^
+  symbol:   class ItemStack
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:32: error: cannot find symbol
+	default float getChargePercent(@NotNull ItemStack stack) {
+	                                        ^
+  symbol:   class ItemStack
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:43: error: cannot find symbol
+	default int getCharge(@NotNull ItemStack stack) {
+	                               ^
+  symbol:   class ItemStack
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:56: error: cannot find symbol
+	default boolean changeCharge(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand) {
+	                                      ^
+  symbol:   class Player
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:56: error: cannot find symbol
+	default boolean changeCharge(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand) {
+	                                                              ^
+  symbol:   class ItemStack
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:56: error: cannot find symbol
+	default boolean changeCharge(@NotNull Player player, @NotNull ItemStack stack, @Nullable InteractionHand hand) {
+	                                                                                         ^
+  symbol:   class InteractionHand
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IExtraFunction.java:28: error: cannot find symbol
+	boolean doExtraFunction(@NotNull ItemStack stack, @NotNull Player player, @Nullable InteractionHand hand);
+	                                 ^
+  symbol:   class ItemStack
+  location: interface IExtraFunction
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IExtraFunction.java:28: error: cannot find symbol
+	boolean doExtraFunction(@NotNull ItemStack stack, @NotNull Player player, @Nullable InteractionHand hand);
+	                                                           ^
+  symbol:   class Player
+  location: interface IExtraFunction
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IExtraFunction.java:28: error: cannot find symbol
+	boolean doExtraFunction(@NotNull ItemStack stack, @NotNull Player player, @Nullable InteractionHand hand);
+	                                                                                    ^
+  symbol:   class InteractionHand
+  location: interface IExtraFunction
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchChestItem.java:29: error: cannot find symbol
+	boolean updateInAlchChest(@NotNull Level level, @NotNull BlockPos pos, @NotNull ItemStack stack);
+	                                   ^
+  symbol:   class Level
+  location: interface IAlchChestItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchChestItem.java:29: error: cannot find symbol
+	boolean updateInAlchChest(@NotNull Level level, @NotNull BlockPos pos, @NotNull ItemStack stack);
+	                                                         ^
+  symbol:   class BlockPos
+  location: interface IAlchChestItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchChestItem.java:29: error: cannot find symbol
+	boolean updateInAlchChest(@NotNull Level level, @NotNull BlockPos pos, @NotNull ItemStack stack);
+	                                                                                ^
+  symbol:   class ItemStack
+  location: interface IAlchChestItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchBagItem.java:29: error: cannot find symbol
+	boolean updateInAlchBag(@NotNull IItemHandler inv, @NotNull Player player, @NotNull ItemStack stack);
+	                                 ^
+  symbol:   class IItemHandler
+  location: interface IAlchBagItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchBagItem.java:29: error: cannot find symbol
+	boolean updateInAlchBag(@NotNull IItemHandler inv, @NotNull Player player, @NotNull ItemStack stack);
+	                                                            ^
+  symbol:   class Player
+  location: interface IAlchBagItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IAlchBagItem.java:29: error: cannot find symbol
+	boolean updateInAlchBag(@NotNull IItemHandler inv, @NotNull Player player, @NotNull ItemStack stack);
+	                                                                                    ^
+  symbol:   class ItemStack
+  location: interface IAlchBagItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:46: error: cannot find symbol
+	default boolean hasKnowledge(@NotNull ItemStack stack) {
+	                                      ^
+  symbol:   class ItemStack
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:5: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:6: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.Tag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:7: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:8: error: package net.minecraft.tags does not exist
+import net.minecraft.tags.TagKey;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:9: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Item;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:10: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:11: error: package net.minecraft.world.level does not exist
+import net.minecraft.world.level.ItemLike;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:12: error: package net.minecraftforge.registries does not exist
+import net.minecraftforge.registries.ForgeRegistries;
+                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:65: error: cannot find symbol
+	default boolean addKnowledge(@NotNull ItemStack stack) {
+	                                      ^
+  symbol:   class ItemStack
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:84: error: cannot find symbol
+	default boolean removeKnowledge(@NotNull ItemStack stack) {
+	                                         ^
+  symbol:   class ItemStack
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:105: error: cannot find symbol
+	IItemHandler getInputAndLocks();
+	^
+  symbol:   class IItemHandler
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:122: error: cannot find symbol
+	void sync(@NotNull ServerPlayer player);
+	                   ^
+  symbol:   class ServerPlayer
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:129: error: cannot find symbol
+	void syncEmc(@NotNull ServerPlayer player);
+	                      ^
+  symbol:   class ServerPlayer
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:138: error: cannot find symbol
+	void syncKnowledgeChange(@NotNull ServerPlayer player, ItemInfo change, boolean learned);
+	                                  ^
+  symbol:   class ServerPlayer
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:147: error: cannot find symbol
+	void syncInputAndLocks(@NotNull ServerPlayer player, List<Integer> slotsChanged, TargetUpdateType updateTargets);
+	                                ^
+  symbol:   class ServerPlayer
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IKnowledgeProvider.java:154: error: cannot find symbol
+	void receiveInputsAndLocks(Map<Integer, ItemStack> changes);
+	                                        ^
+  symbol:   class ItemStack
+  location: interface IKnowledgeProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:26: error: cannot find symbol
+	private final Item item;
+	              ^
+  symbol:   class Item
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:28: error: cannot find symbol
+	private final CompoundTag nbt;
+	              ^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:30: error: cannot find symbol
+	private ItemInfo(@NotNull ItemLike item, @Nullable CompoundTag nbt) {
+	                          ^
+  symbol:   class ItemLike
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:30: error: cannot find symbol
+	private ItemInfo(@NotNull ItemLike item, @Nullable CompoundTag nbt) {
+	                                                   ^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:40: error: cannot find symbol
+	public static ItemInfo fromItem(@NotNull ItemLike item, @Nullable CompoundTag nbt) {
+	                                         ^
+  symbol:   class ItemLike
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:40: error: cannot find symbol
+	public static ItemInfo fromItem(@NotNull ItemLike item, @Nullable CompoundTag nbt) {
+	                                                                  ^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:49: error: cannot find symbol
+	public static ItemInfo fromItem(@NotNull ItemLike item) {
+	                                         ^
+  symbol:   class ItemLike
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:58: error: cannot find symbol
+	public static ItemInfo fromStack(@NotNull ItemStack stack) {
+	                                          ^
+  symbol:   class ItemStack
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:6: error: package net.minecraft.core.HolderSet does not exist
+import net.minecraft.core.HolderSet.Named;
+                                   ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:7: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:8: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:9: error: package net.minecraft.tags does not exist
+import net.minecraft.tags.TagKey;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:10: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Item;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:11: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:12: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Items;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:13: error: package net.minecraft.world.level does not exist
+import net.minecraft.world.level.ItemLike;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:14: error: package net.minecraftforge.registries does not exist
+import net.minecraftforge.registries.ForgeRegistries;
+                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:15: error: package net.minecraftforge.registries.tags does not exist
+import net.minecraftforge.registries.tags.ITag;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNBTNSSTag.java:4: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNBTNSSTag.java:5: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:10: error: package net.minecraft.core does not exist
+import net.minecraft.core.Holder;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:11: error: package net.minecraft.core.HolderSet does not exist
+import net.minecraft.core.HolderSet.Named;
+                                   ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:12: error: package net.minecraft.core does not exist
+import net.minecraft.core.Registry;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:13: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:14: error: package net.minecraft.tags does not exist
+import net.minecraft.tags.TagKey;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:15: error: package net.minecraftforge.registries does not exist
+import net.minecraftforge.registries.IForgeRegistry;
+                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:16: error: package net.minecraftforge.registries.tags does not exist
+import net.minecraftforge.registries.tags.ITag;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:17: error: package net.minecraftforge.registries.tags does not exist
+import net.minecraftforge.registries.tags.ITagManager;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSTag.java:4: error: package net.minecraftforge.registries.tags does not exist
+import net.minecraftforge.registries.tags.ITag;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSNBT.java:3: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:22: error: cannot find symbol
+public final class NSSItem extends AbstractNBTNSSTag<Item> {
+                                                     ^
+  symbol: class Item
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:87: error: cannot find symbol
+	public static ItemInfo read(@NotNull CompoundTag nbt) {
+	                                     ^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:109: error: cannot find symbol
+	public Item getItem() {
+	       ^
+  symbol:   class Item
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:120: error: cannot find symbol
+	public CompoundTag getNBT() {
+	       ^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:140: error: cannot find symbol
+	public boolean is(TagKey<Item> tag) {
+	                  ^
+  symbol:   class TagKey
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:140: error: cannot find symbol
+	public boolean is(TagKey<Item> tag) {
+	                         ^
+  symbol:   class Item
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:147: error: cannot find symbol
+	public ItemStack createStack() {
+	       ^
+  symbol:   class ItemStack
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:160: error: cannot find symbol
+	public CompoundTag write(@NotNull CompoundTag nbt) {
+	                                  ^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:160: error: cannot find symbol
+	public CompoundTag write(@NotNull CompoundTag nbt) {
+	       ^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:195: error: cannot find symbol
+	private ResourceLocation getRegistryName() {
+	        ^
+  symbol:   class ResourceLocation
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:24: error: cannot find symbol
+	private NSSItem(@NotNull ResourceLocation resourceLocation, boolean isTag, @Nullable CompoundTag nbt) {
+	                         ^
+  symbol:   class ResourceLocation
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:24: error: cannot find symbol
+	private NSSItem(@NotNull ResourceLocation resourceLocation, boolean isTag, @Nullable CompoundTag nbt) {
+	                                                                                     ^
+  symbol:   class CompoundTag
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:32: error: cannot find symbol
+	public static NSSItem createItem(@NotNull ItemStack stack) {
+	                                          ^
+  symbol:   class ItemStack
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:52: error: cannot find symbol
+	public static NSSItem createItem(@NotNull ItemLike itemProvider) {
+	                                          ^
+  symbol:   class ItemLike
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:60: error: cannot find symbol
+	public static NSSItem createItem(@NotNull ItemLike itemProvider, @Nullable CompoundTag nbt) {
+	                                          ^
+  symbol:   class ItemLike
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:60: error: cannot find symbol
+	public static NSSItem createItem(@NotNull ItemLike itemProvider, @Nullable CompoundTag nbt) {
+	                                                                           ^
+  symbol:   class CompoundTag
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:77: error: cannot find symbol
+	public static NSSItem createItem(@NotNull ResourceLocation itemID) {
+	                                          ^
+  symbol:   class ResourceLocation
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:85: error: cannot find symbol
+	public static NSSItem createItem(@NotNull ResourceLocation itemID, @Nullable CompoundTag nbt) {
+	                                          ^
+  symbol:   class ResourceLocation
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:85: error: cannot find symbol
+	public static NSSItem createItem(@NotNull ResourceLocation itemID, @Nullable CompoundTag nbt) {
+	                                                                             ^
+  symbol:   class CompoundTag
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:93: error: cannot find symbol
+	public static NSSItem createTag(@NotNull ResourceLocation tagId) {
+	                                         ^
+  symbol:   class ResourceLocation
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:101: error: cannot find symbol
+	public static NSSItem createTag(@NotNull TagKey<Item> tag) {
+	                                         ^
+  symbol:   class TagKey
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:101: error: cannot find symbol
+	public static NSSItem createTag(@NotNull TagKey<Item> tag) {
+	                                                ^
+  symbol:   class Item
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:125: error: cannot find symbol
+	protected Optional<Either<Named<Item>, ITag<Item>>> getTag() {
+	                          ^
+  symbol:   class Named
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:125: error: cannot find symbol
+	protected Optional<Either<Named<Item>, ITag<Item>>> getTag() {
+	                                ^
+  symbol:   class Item
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:125: error: cannot find symbol
+	protected Optional<Either<Named<Item>, ITag<Item>>> getTag() {
+	                                       ^
+  symbol:   class ITag
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:125: error: cannot find symbol
+	protected Optional<Either<Named<Item>, ITag<Item>>> getTag() {
+	                                            ^
+  symbol:   class Item
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:130: error: cannot find symbol
+	protected Function<Item, NormalizedSimpleStack> createNew() {
+	                   ^
+  symbol:   class Item
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNBTNSSTag.java:23: error: cannot find symbol
+	private final CompoundTag nbt;
+	              ^
+  symbol:   class CompoundTag
+  location: class AbstractNBTNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNBTNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNBTNSSTag.java:25: error: cannot find symbol
+	protected AbstractNBTNSSTag(@NotNull ResourceLocation resourceLocation, boolean isTag, @Nullable CompoundTag nbt) {
+	                                     ^
+  symbol:   class ResourceLocation
+  location: class AbstractNBTNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNBTNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNBTNSSTag.java:25: error: cannot find symbol
+	protected AbstractNBTNSSTag(@NotNull ResourceLocation resourceLocation, boolean isTag, @Nullable CompoundTag nbt) {
+	                                                                                                 ^
+  symbol:   class CompoundTag
+  location: class AbstractNBTNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNBTNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNBTNSSTag.java:32: error: cannot find symbol
+	public CompoundTag getNBT() {
+	       ^
+  symbol:   class CompoundTag
+  location: class AbstractNBTNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNBTNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:52: error: cannot find symbol
+	private final ResourceLocation resourceLocation;
+	              ^
+  symbol:   class ResourceLocation
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:55: error: cannot find symbol
+	protected AbstractNSSTag(@NotNull ResourceLocation resourceLocation, boolean isTag) {
+	                                  ^
+  symbol:   class ResourceLocation
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:67: error: cannot find symbol
+	public ResourceLocation getResourceLocation() {
+	       ^
+  symbol:   class ResourceLocation
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:96: error: cannot find symbol
+	protected abstract Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag();
+	                                   ^
+  symbol:   class Named
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:96: error: cannot find symbol
+	protected abstract Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag();
+	                                                ^
+  symbol:   class ITag
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:101: error: cannot find symbol
+	protected final Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag(Registry<TYPE> registry) {
+	                                                                 ^
+  symbol:   class Registry
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:101: error: cannot find symbol
+	protected final Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag(Registry<TYPE> registry) {
+	                                ^
+  symbol:   class Named
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:101: error: cannot find symbol
+	protected final Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag(Registry<TYPE> registry) {
+	                                             ^
+  symbol:   class ITag
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:112: error: cannot find symbol
+	protected final Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag(IForgeRegistry<? extends TYPE> registry) {
+	                                                                 ^
+  symbol:   class IForgeRegistry
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:112: error: cannot find symbol
+	protected final Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag(IForgeRegistry<? extends TYPE> registry) {
+	                                ^
+  symbol:   class Named
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:112: error: cannot find symbol
+	protected final Optional<Either<Named<TYPE>, ITag<TYPE>>> getTag(IForgeRegistry<? extends TYPE> registry) {
+	                                             ^
+  symbol:   class ITag
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSNBT.java:17: error: cannot find symbol
+	CompoundTag getNBT();
+	^
+  symbol:   class CompoundTag
+  location: interface NSSNBT
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:28: error: cannot find symbol
+	IItemHandler getBag(@NotNull DyeColor color);
+	                             ^
+  symbol:   class DyeColor
+  location: interface IAlchBagProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:28: error: cannot find symbol
+	IItemHandler getBag(@NotNull DyeColor color);
+	^
+  symbol:   class IItemHandler
+  location: interface IAlchBagProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:36: error: cannot find symbol
+	void sync(DyeColor color, @NotNull ServerPlayer player);
+	          ^
+  symbol:   class DyeColor
+  location: interface IAlchBagProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/IAlchBagProvider.java:36: error: cannot find symbol
+	void sync(DyeColor color, @NotNull ServerPlayer player);
+	                                   ^
+  symbol:   class ServerPlayer
+  location: interface IAlchBagProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nbt/INBTProcessor.java:4: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nbt/INBTProcessor.java:81: error: cannot find symbol
+	default CompoundTag getPersistentNBT(@NotNull ItemInfo info) {
+	        ^
+  symbol:   class CompoundTag
+  location: interface INBTProcessor
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:5: error: package net.minecraft.core does not exist
+import net.minecraft.core.BlockPos;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:6: error: package net.minecraft.core does not exist
+import net.minecraft.core.Direction;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:7: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:8: error: package net.minecraft.world.level.block.entity does not exist
+import net.minecraft.world.level.block.entity.BlockEntity;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:9: error: package net.minecraft.world.level.block.entity does not exist
+import net.minecraft.world.level.block.entity.BlockEntityType;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:10: error: package net.minecraft.world.level.block.state does not exist
+import net.minecraft.world.level.block.state.BlockState;
+                                            ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:11: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:12: error: package net.minecraftforge.common.util does not exist
+import net.minecraftforge.common.util.LazyOptional;
+                                     ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:24: error: cannot find symbol
+public class BaseEmcBlockEntity extends BlockEntity implements IEmcStorage {
+                                        ^
+  symbol: class BlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:26: error: cannot find symbol
+	private LazyOptional<IEmcStorage> emcStorageCapability;
+	        ^
+  symbol:   class LazyOptional
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:30: error: cannot find symbol
+	protected BaseEmcBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
+	                             ^
+  symbol:   class BlockEntityType
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:30: error: cannot find symbol
+	protected BaseEmcBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
+	                                                      ^
+  symbol:   class BlockPos
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:30: error: cannot find symbol
+	protected BaseEmcBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
+	                                                                    ^
+  symbol:   class BlockState
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:161: error: cannot find symbol
+	protected void saveAdditional(@NotNull CompoundTag tag) {
+	                                       ^
+  symbol:   class CompoundTag
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:170: error: cannot find symbol
+	public void load(@NotNull CompoundTag tag) {
+	                          ^
+  symbol:   class CompoundTag
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:181: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(@NotNull Capability<T> cap, @Nullable Direction side) {
+	                                                  ^
+  symbol:   class Capability
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:181: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(@NotNull Capability<T> cap, @Nullable Direction side) {
+	                                                                               ^
+  symbol:   class Direction
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:181: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(@NotNull Capability<T> cap, @Nullable Direction side) {
+	           ^
+  symbol:   class LazyOptional
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:3: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:4: error: package net.minecraft.sounds does not exist
+import net.minecraft.sounds.SoundEvent;
+                           ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:5: error: package net.minecraftforge.registries does not exist
+import net.minecraftforge.registries.ForgeRegistries;
+                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:6: error: package net.minecraftforge.registries does not exist
+import net.minecraftforge.registries.RegistryObject;
+                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:10: error: cannot find symbol
+	public static RegistryObject<SoundEvent> WIND = get("windmagic");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:10: error: cannot find symbol
+	public static RegistryObject<SoundEvent> WIND = get("windmagic");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:11: error: cannot find symbol
+	public static RegistryObject<SoundEvent> WATER = get("watermagic");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:11: error: cannot find symbol
+	public static RegistryObject<SoundEvent> WATER = get("watermagic");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:12: error: cannot find symbol
+	public static RegistryObject<SoundEvent> POWER = get("power");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:12: error: cannot find symbol
+	public static RegistryObject<SoundEvent> POWER = get("power");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:13: error: cannot find symbol
+	public static RegistryObject<SoundEvent> HEAL = get("heal");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:13: error: cannot find symbol
+	public static RegistryObject<SoundEvent> HEAL = get("heal");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:14: error: cannot find symbol
+	public static RegistryObject<SoundEvent> DESTRUCT = get("destruct");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:14: error: cannot find symbol
+	public static RegistryObject<SoundEvent> DESTRUCT = get("destruct");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:15: error: cannot find symbol
+	public static RegistryObject<SoundEvent> CHARGE = get("charge");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:15: error: cannot find symbol
+	public static RegistryObject<SoundEvent> CHARGE = get("charge");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:16: error: cannot find symbol
+	public static RegistryObject<SoundEvent> UNCHARGE = get("uncharge");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:16: error: cannot find symbol
+	public static RegistryObject<SoundEvent> UNCHARGE = get("uncharge");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:17: error: cannot find symbol
+	public static RegistryObject<SoundEvent> TRANSMUTE = get("transmute");
+	              ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:17: error: cannot find symbol
+	public static RegistryObject<SoundEvent> TRANSMUTE = get("transmute");
+	                             ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:22: error: cannot find symbol
+	private static RegistryObject<SoundEvent> get(String name) {
+	               ^
+  symbol:   class RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:22: error: cannot find symbol
+	private static RegistryObject<SoundEvent> get(String name) {
+	                              ^
+  symbol:   class SoundEvent
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:6: error: package net.minecraft.core.HolderSet does not exist
+import net.minecraft.core.HolderSet.Named;
+                                   ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:7: error: package net.minecraft.nbt does not exist
+import net.minecraft.nbt.CompoundTag;
+                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:8: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:9: error: package net.minecraft.tags does not exist
+import net.minecraft.tags.TagKey;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:10: error: package net.minecraft.world.level.material does not exist
+import net.minecraft.world.level.material.Fluid;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:11: error: package net.minecraft.world.level.material does not exist
+import net.minecraft.world.level.material.Fluids;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:12: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:13: error: package net.minecraftforge.registries does not exist
+import net.minecraftforge.registries.ForgeRegistries;
+                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:14: error: package net.minecraftforge.registries.tags does not exist
+import net.minecraftforge.registries.tags.ITag;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:21: error: cannot find symbol
+public final class NSSFluid extends AbstractNBTNSSTag<Fluid> {
+                                                      ^
+  symbol: class Fluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:23: error: cannot find symbol
+	private NSSFluid(@NotNull ResourceLocation resourceLocation, boolean isTag, @Nullable CompoundTag nbt) {
+	                          ^
+  symbol:   class ResourceLocation
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:23: error: cannot find symbol
+	private NSSFluid(@NotNull ResourceLocation resourceLocation, boolean isTag, @Nullable CompoundTag nbt) {
+	                                                                                      ^
+  symbol:   class CompoundTag
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:31: error: cannot find symbol
+	public static NSSFluid createFluid(@NotNull FluidStack stack) {
+	                                            ^
+  symbol:   class FluidStack
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:40: error: cannot find symbol
+	public static NSSFluid createFluid(@NotNull Fluid fluid) {
+	                                            ^
+  symbol:   class Fluid
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:48: error: cannot find symbol
+	public static NSSFluid createFluid(@NotNull Fluid fluid, @Nullable CompoundTag nbt) {
+	                                            ^
+  symbol:   class Fluid
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:48: error: cannot find symbol
+	public static NSSFluid createFluid(@NotNull Fluid fluid, @Nullable CompoundTag nbt) {
+	                                                                   ^
+  symbol:   class CompoundTag
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:64: error: cannot find symbol
+	public static NSSFluid createFluid(@NotNull ResourceLocation fluidID) {
+	                                            ^
+  symbol:   class ResourceLocation
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:72: error: cannot find symbol
+	public static NSSFluid createFluid(@NotNull ResourceLocation fluidID, @Nullable CompoundTag nbt) {
+	                                            ^
+  symbol:   class ResourceLocation
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:72: error: cannot find symbol
+	public static NSSFluid createFluid(@NotNull ResourceLocation fluidID, @Nullable CompoundTag nbt) {
+	                                                                                ^
+  symbol:   class CompoundTag
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:80: error: cannot find symbol
+	public static NSSFluid createTag(@NotNull ResourceLocation tagId) {
+	                                          ^
+  symbol:   class ResourceLocation
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:88: error: cannot find symbol
+	public static NSSFluid createTag(@NotNull TagKey<Fluid> tag) {
+	                                          ^
+  symbol:   class TagKey
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:88: error: cannot find symbol
+	public static NSSFluid createTag(@NotNull TagKey<Fluid> tag) {
+	                                                 ^
+  symbol:   class Fluid
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:111: error: cannot find symbol
+	protected Optional<Either<Named<Fluid>, ITag<Fluid>>> getTag() {
+	                          ^
+  symbol:   class Named
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:111: error: cannot find symbol
+	protected Optional<Either<Named<Fluid>, ITag<Fluid>>> getTag() {
+	                                ^
+  symbol:   class Fluid
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:111: error: cannot find symbol
+	protected Optional<Either<Named<Fluid>, ITag<Fluid>>> getTag() {
+	                                        ^
+  symbol:   class ITag
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:111: error: cannot find symbol
+	protected Optional<Either<Named<Fluid>, ITag<Fluid>>> getTag() {
+	                                             ^
+  symbol:   class Fluid
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:116: error: cannot find symbol
+	protected Function<Fluid, NormalizedSimpleStack> createNew() {
+	                   ^
+  symbol:   class Fluid
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilder.java:14: error: package net.minecraft does not exist
+import net.minecraft.MethodsReturnNonnullByDefault;
+                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilder.java:15: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:9: error: package net.minecraft does not exist
+import net.minecraft.MethodsReturnNonnullByDefault;
+                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:10: error: package net.minecraft.tags does not exist
+import net.minecraft.tags.TagKey;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:11: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Item;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:12: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:13: error: package net.minecraft.world.level does not exist
+import net.minecraft.world.level.ItemLike;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:14: error: package net.minecraft.world.level.material does not exist
+import net.minecraft.world.level.material.Fluid;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:15: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:8: error: package net.minecraft does not exist
+import net.minecraft.MethodsReturnNonnullByDefault;
+                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:9: error: package net.minecraft.tags does not exist
+import net.minecraft.tags.TagKey;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:10: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Item;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:11: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:12: error: package net.minecraft.world.level does not exist
+import net.minecraft.world.level.ItemLike;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:13: error: package net.minecraft.world.level.material does not exist
+import net.minecraft.world.level.material.Fluid;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:14: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:24: error: cannot find symbol
+@MethodsReturnNonnullByDefault
+ ^
+  symbol: class MethodsReturnNonnullByDefault
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:23: error: cannot find symbol
+@MethodsReturnNonnullByDefault
+ ^
+  symbol: class MethodsReturnNonnullByDefault
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilder.java:19: error: cannot find symbol
+@MethodsReturnNonnullByDefault
+ ^
+  symbol: class MethodsReturnNonnullByDefault
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilder.java:9: error: package net.minecraft does not exist
+import net.minecraft.MethodsReturnNonnullByDefault;
+                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:8: error: package net.minecraft does not exist
+import net.minecraft.MethodsReturnNonnullByDefault;
+                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:9: error: package net.minecraft.tags does not exist
+import net.minecraft.tags.TagKey;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:10: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Item;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:11: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:12: error: package net.minecraft.world.level does not exist
+import net.minecraft.world.level.ItemLike;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:13: error: package net.minecraft.world.level.material does not exist
+import net.minecraft.world.level.material.Fluid;
+                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:14: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:22: error: cannot find symbol
+@MethodsReturnNonnullByDefault
+ ^
+  symbol: class MethodsReturnNonnullByDefault
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilder.java:15: error: cannot find symbol
+@MethodsReturnNonnullByDefault
+ ^
+  symbol: class MethodsReturnNonnullByDefault
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:65: error: cannot find symbol
+	default CustomConversionBuilder before(ItemStack stack, long emc) {
+	                                       ^
+  symbol:   class ItemStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:75: error: cannot find symbol
+	default CustomConversionBuilder before(ItemLike itemProvider, long emc) {
+	                                       ^
+  symbol:   class ItemLike
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:85: error: cannot find symbol
+	default CustomConversionBuilder before(TagKey<Item> tag, long emc) {
+	                                       ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:85: error: cannot find symbol
+	default CustomConversionBuilder before(TagKey<Item> tag, long emc) {
+	                                              ^
+  symbol:   class Item
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:97: error: cannot find symbol
+	default CustomConversionBuilder before(ItemStack stack) {
+	                                       ^
+  symbol:   class ItemStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:106: error: cannot find symbol
+	default CustomConversionBuilder before(ItemLike itemProvider) {
+	                                       ^
+  symbol:   class ItemLike
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:115: error: cannot find symbol
+	default CustomConversionBuilder before(TagKey<Item> tag) {
+	                                       ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:115: error: cannot find symbol
+	default CustomConversionBuilder before(TagKey<Item> tag) {
+	                                              ^
+  symbol:   class Item
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:128: error: cannot find symbol
+	default CustomConversionBuilder after(ItemStack stack, long emc) {
+	                                      ^
+  symbol:   class ItemStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:138: error: cannot find symbol
+	default CustomConversionBuilder after(ItemLike itemProvider, long emc) {
+	                                      ^
+  symbol:   class ItemLike
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:148: error: cannot find symbol
+	default CustomConversionBuilder after(TagKey<Item> tag, long emc) {
+	                                      ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:148: error: cannot find symbol
+	default CustomConversionBuilder after(TagKey<Item> tag, long emc) {
+	                                             ^
+  symbol:   class Item
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:160: error: cannot find symbol
+	default CustomConversionBuilder after(ItemStack stack) {
+	                                      ^
+  symbol:   class ItemStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:169: error: cannot find symbol
+	default CustomConversionBuilder after(ItemLike itemProvider) {
+	                                      ^
+  symbol:   class ItemLike
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:178: error: cannot find symbol
+	default CustomConversionBuilder after(TagKey<Item> tag) {
+	                                      ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:178: error: cannot find symbol
+	default CustomConversionBuilder after(TagKey<Item> tag) {
+	                                             ^
+  symbol:   class Item
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:191: error: cannot find symbol
+	default CustomConversionBuilder before(FluidStack stack, long emc) {
+	                                       ^
+  symbol:   class FluidStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:201: error: cannot find symbol
+	default CustomConversionBuilder before(Fluid fluid, long emc) {
+	                                       ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:213: error: cannot find symbol
+	default CustomConversionBuilder beforeFluid(TagKey<Fluid> tag, long emc) {
+	                                            ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:213: error: cannot find symbol
+	default CustomConversionBuilder beforeFluid(TagKey<Fluid> tag, long emc) {
+	                                                   ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:225: error: cannot find symbol
+	default CustomConversionBuilder before(FluidStack stack) {
+	                                       ^
+  symbol:   class FluidStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:234: error: cannot find symbol
+	default CustomConversionBuilder before(Fluid fluid) {
+	                                       ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:245: error: cannot find symbol
+	default CustomConversionBuilder beforeFluid(TagKey<Fluid> tag) {
+	                                            ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:245: error: cannot find symbol
+	default CustomConversionBuilder beforeFluid(TagKey<Fluid> tag) {
+	                                                   ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:258: error: cannot find symbol
+	default CustomConversionBuilder after(FluidStack stack, long emc) {
+	                                      ^
+  symbol:   class FluidStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:268: error: cannot find symbol
+	default CustomConversionBuilder after(Fluid fluid, long emc) {
+	                                      ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:280: error: cannot find symbol
+	default CustomConversionBuilder afterFluid(TagKey<Fluid> tag, long emc) {
+	                                           ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:280: error: cannot find symbol
+	default CustomConversionBuilder afterFluid(TagKey<Fluid> tag, long emc) {
+	                                                  ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:292: error: cannot find symbol
+	default CustomConversionBuilder after(FluidStack stack) {
+	                                      ^
+  symbol:   class FluidStack
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:301: error: cannot find symbol
+	default CustomConversionBuilder after(Fluid fluid) {
+	                                      ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:312: error: cannot find symbol
+	default CustomConversionBuilder afterFluid(TagKey<Fluid> tag) {
+	                                           ^
+  symbol:   class TagKey
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:312: error: cannot find symbol
+	default CustomConversionBuilder afterFluid(TagKey<Fluid> tag) {
+	                                                  ^
+  symbol:   class Fluid
+  location: interface CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:50: error: cannot find symbol
+	default BUILDER ingredient(ItemStack input) {
+	                           ^
+  symbol:   class ItemStack
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:59: error: cannot find symbol
+	default BUILDER ingredient(ItemLike input) {
+	                           ^
+  symbol:   class ItemLike
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:69: error: cannot find symbol
+	default BUILDER ingredient(ItemLike input, int amount) {
+	                           ^
+  symbol:   class ItemLike
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:78: error: cannot find symbol
+	default BUILDER ingredient(TagKey<Item> input) {
+	                           ^
+  symbol:   class TagKey
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:78: error: cannot find symbol
+	default BUILDER ingredient(TagKey<Item> input) {
+	                                  ^
+  symbol:   class Item
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:88: error: cannot find symbol
+	default BUILDER ingredient(TagKey<Item> input, int amount) {
+	                           ^
+  symbol:   class TagKey
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:88: error: cannot find symbol
+	default BUILDER ingredient(TagKey<Item> input, int amount) {
+	                                  ^
+  symbol:   class Item
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:100: error: cannot find symbol
+	default BUILDER ingredient(FluidStack input) {
+	                           ^
+  symbol:   class FluidStack
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:109: error: cannot find symbol
+	default BUILDER ingredient(Fluid input) {
+	                           ^
+  symbol:   class Fluid
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:119: error: cannot find symbol
+	default BUILDER ingredient(Fluid input, int amount) {
+	                           ^
+  symbol:   class Fluid
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:130: error: cannot find symbol
+	default BUILDER ingredientFluid(TagKey<Fluid> input) {
+	                                ^
+  symbol:   class TagKey
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:130: error: cannot find symbol
+	default BUILDER ingredientFluid(TagKey<Fluid> input) {
+	                                       ^
+  symbol:   class Fluid
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:142: error: cannot find symbol
+	default BUILDER ingredientFluid(TagKey<Fluid> input, int amount) {
+	                                ^
+  symbol:   class TagKey
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:142: error: cannot find symbol
+	default BUILDER ingredientFluid(TagKey<Fluid> input, int amount) {
+	                                       ^
+  symbol:   class Fluid
+  location: interface ConversionBuilderNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:52: error: cannot find symbol
+	default BUILDER conversion(ItemStack output) {
+	                           ^
+  symbol:   class ItemStack
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:61: error: cannot find symbol
+	default BUILDER conversion(ItemLike output) {
+	                           ^
+  symbol:   class ItemLike
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:71: error: cannot find symbol
+	default BUILDER conversion(ItemLike output, int amount) {
+	                           ^
+  symbol:   class ItemLike
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:80: error: cannot find symbol
+	default BUILDER conversion(TagKey<Item> output) {
+	                           ^
+  symbol:   class TagKey
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:80: error: cannot find symbol
+	default BUILDER conversion(TagKey<Item> output) {
+	                                  ^
+  symbol:   class Item
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:90: error: cannot find symbol
+	default BUILDER conversion(TagKey<Item> output, int amount) {
+	                           ^
+  symbol:   class TagKey
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:90: error: cannot find symbol
+	default BUILDER conversion(TagKey<Item> output, int amount) {
+	                                  ^
+  symbol:   class Item
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:102: error: cannot find symbol
+	default BUILDER conversion(FluidStack output) {
+	                           ^
+  symbol:   class FluidStack
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:111: error: cannot find symbol
+	default BUILDER conversion(Fluid output) {
+	                           ^
+  symbol:   class Fluid
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:121: error: cannot find symbol
+	default BUILDER conversion(Fluid output, int amount) {
+	                           ^
+  symbol:   class Fluid
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:132: error: cannot find symbol
+	default BUILDER conversionFluid(TagKey<Fluid> output) {
+	                                ^
+  symbol:   class TagKey
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:132: error: cannot find symbol
+	default BUILDER conversionFluid(TagKey<Fluid> output) {
+	                                       ^
+  symbol:   class Fluid
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:144: error: cannot find symbol
+	default BUILDER conversionFluid(TagKey<Fluid> output, int amount) {
+	                                ^
+  symbol:   class TagKey
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:144: error: cannot find symbol
+	default BUILDER conversionFluid(TagKey<Fluid> output, int amount) {
+	                                       ^
+  symbol:   class Fluid
+  location: interface CustomConversionNSSHelper<BUILDER>
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionGroupBuilder.java:9: error: package net.minecraft does not exist
+import net.minecraft.MethodsReturnNonnullByDefault;
+                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionGroupBuilder.java:16: error: cannot find symbol
+@MethodsReturnNonnullByDefault
+ ^
+  symbol: class MethodsReturnNonnullByDefault
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilder.java:27: error: cannot find symbol
+	private final ResourceLocation id;
+	              ^
+  symbol:   class ResourceLocation
+  location: class CustomConversionBuilder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilder.java:32: error: cannot find symbol
+	CustomConversionBuilder(ResourceLocation id) {
+	                        ^
+  symbol:   class ResourceLocation
+  location: class CustomConversionBuilder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:11: error: package net.minecraft does not exist
+import net.minecraft.MethodsReturnNonnullByDefault;
+                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:12: error: package net.minecraft.core does not exist
+import net.minecraft.core.HolderLookup;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:13: error: package net.minecraft.data does not exist
+import net.minecraft.data.CachedOutput;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:14: error: package net.minecraft.data does not exist
+import net.minecraft.data.DataProvider;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:15: error: package net.minecraft.data does not exist
+import net.minecraft.data.PackOutput;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:16: error: package net.minecraft.data.PackOutput does not exist
+import net.minecraft.data.PackOutput.Target;
+                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:17: error: package net.minecraft.resources does not exist
+import net.minecraft.resources.ResourceLocation;
+                              ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:24: error: cannot find symbol
+public abstract class CustomConversionProvider implements DataProvider {
+                                                          ^
+  symbol: class DataProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:23: error: cannot find symbol
+@MethodsReturnNonnullByDefault
+ ^
+  symbol: class MethodsReturnNonnullByDefault
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:26: error: cannot find symbol
+	private final Map<ResourceLocation, CustomConversionBuilder> customConversions = new LinkedHashMap<>();
+	                  ^
+  symbol:   class ResourceLocation
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:27: error: package HolderLookup does not exist
+	private final CompletableFuture<HolderLookup.Provider> lookupProvider;
+	                                            ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:30: error: cannot find symbol
+	protected CustomConversionProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
+	                                   ^
+  symbol:   class PackOutput
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:30: error: package HolderLookup does not exist
+	protected CustomConversionProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
+	                                                                                    ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:36: error: cannot find symbol
+	public CompletableFuture<?> run(CachedOutput output) {
+	                                ^
+  symbol:   class CachedOutput
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:57: error: package HolderLookup does not exist
+	protected abstract void addCustomConversions(HolderLookup.Provider registries);
+	                                                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:66: error: cannot find symbol
+	protected CustomConversionBuilder createConversionBuilder(ResourceLocation id) {
+	                                                          ^
+  symbol:   class ResourceLocation
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:6: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Item;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:7: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.ItemStack;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:8: error: package net.minecraft.world.item does not exist
+import net.minecraft.world.item.Items;
+                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:9: error: package net.minecraft.world.level.block does not exist
+import net.minecraft.world.level.block.Block;
+                                      ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:32: error: cannot find symbol
+	default boolean hasValue(@NotNull Block block) {
+	                                  ^
+  symbol:   class Block
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:47: error: cannot find symbol
+	default boolean hasValue(@NotNull Item item) {
+	                                  ^
+  symbol:   class Item
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:64: error: cannot find symbol
+	default boolean hasValue(@NotNull ItemStack stack) {
+	                                  ^
+  symbol:   class ItemStack
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:95: error: cannot find symbol
+	default long getValue(@NotNull Block block) {
+	                               ^
+  symbol:   class Block
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:111: error: cannot find symbol
+	default long getValue(@NotNull Item item) {
+	                               ^
+  symbol:   class Item
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:129: error: cannot find symbol
+	default long getValue(@NotNull ItemStack stack) {
+	                               ^
+  symbol:   class ItemStack
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:161: error: cannot find symbol
+	default long getSellValue(@NotNull ItemStack stack) {
+	                                   ^
+  symbol:   class ItemStack
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/IEMCMapper.java:5: error: package net.minecraft.core does not exist
+import net.minecraft.core.RegistryAccess;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/IEMCMapper.java:6: error: package net.minecraft.server does not exist
+import net.minecraft.server.ReloadableServerResources;
+                           ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/IEMCMapper.java:7: error: package net.minecraft.server.packs.resources does not exist
+import net.minecraft.server.packs.resources.ResourceManager;
+                                           ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/IEMCMapper.java:47: error: cannot find symbol
+	void addMappings(IMappingCollector<T, V> mapper, CommentedFileConfig config, ReloadableServerResources serverResources, RegistryAccess registryAccess, ResourceManager resourceManager);
+	                                                                             ^
+  symbol:   class ReloadableServerResources
+  location: interface IEMCMapper<T,V>
+  where T,V are type-variables:
+    T extends Object declared in interface IEMCMapper
+    V extends Comparable<V> declared in interface IEMCMapper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/IEMCMapper.java:47: error: cannot find symbol
+	void addMappings(IMappingCollector<T, V> mapper, CommentedFileConfig config, ReloadableServerResources serverResources, RegistryAccess registryAccess, ResourceManager resourceManager);
+	                                                                                                                        ^
+  symbol:   class RegistryAccess
+  location: interface IEMCMapper<T,V>
+  where T,V are type-variables:
+    T extends Object declared in interface IEMCMapper
+    V extends Comparable<V> declared in interface IEMCMapper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/IEMCMapper.java:47: error: cannot find symbol
+	void addMappings(IMappingCollector<T, V> mapper, CommentedFileConfig config, ReloadableServerResources serverResources, RegistryAccess registryAccess, ResourceManager resourceManager);
+	                                                                                                                                                       ^
+  symbol:   class ResourceManager
+  location: interface IEMCMapper<T,V>
+  where T,V are type-variables:
+    T extends Object declared in interface IEMCMapper
+    V extends Comparable<V> declared in interface IEMCMapper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/IRecipeTypeMapper.java:5: error: package net.minecraft.core does not exist
+import net.minecraft.core.RegistryAccess;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/IRecipeTypeMapper.java:6: error: package net.minecraft.world.item.crafting does not exist
+import net.minecraft.world.item.crafting.Recipe;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/IRecipeTypeMapper.java:7: error: package net.minecraft.world.item.crafting does not exist
+import net.minecraft.world.item.crafting.RecipeType;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/IRecipeTypeMapper.java:46: error: cannot find symbol
+	boolean canHandle(RecipeType<?> recipeType);
+	                  ^
+  symbol:   class RecipeType
+  location: interface IRecipeTypeMapper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/IRecipeTypeMapper.java:62: error: cannot find symbol
+	boolean handleRecipe(IMappingCollector<NormalizedSimpleStack, Long> mapper, Recipe<?> recipe, RegistryAccess registryAccess, INSSFakeGroupManager fakeGroupManager);
+	                                                                            ^
+  symbol:   class Recipe
+  location: interface IRecipeTypeMapper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/IRecipeTypeMapper.java:62: error: cannot find symbol
+	boolean handleRecipe(IMappingCollector<NormalizedSimpleStack, Long> mapper, Recipe<?> recipe, RegistryAccess registryAccess, INSSFakeGroupManager fakeGroupManager);
+	                                                                                              ^
+  symbol:   class RegistryAccess
+  location: interface IRecipeTypeMapper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/INSSFakeGroupManager.java:5: error: package net.minecraft.util does not exist
+import net.minecraft.util.Tuple;
+                         ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/mapper/recipe/INSSFakeGroupManager.java:21: error: cannot find symbol
+	Tuple<NormalizedSimpleStack, Boolean> getOrCreateFakeGroup(Set<NormalizedSimpleStack> stacks);
+	^
+  symbol:   class Tuple
+  location: interface INSSFakeGroupManager
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/imc/WorldTransmutationEntry.java:3: error: package net.minecraft.world.level.block.state does not exist
+import net.minecraft.world.level.block.state.BlockState;
+                                            ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/imc/WorldTransmutationEntry.java:10: error: cannot find symbol
+public record WorldTransmutationEntry(BlockState origin, BlockState result, BlockState altResult) {
+                                      ^
+  symbol:   class BlockState
+  location: class WorldTransmutationEntry
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/imc/WorldTransmutationEntry.java:10: error: cannot find symbol
+public record WorldTransmutationEntry(BlockState origin, BlockState result, BlockState altResult) {
+                                                         ^
+  symbol:   class BlockState
+  location: class WorldTransmutationEntry
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/imc/WorldTransmutationEntry.java:10: error: cannot find symbol
+public record WorldTransmutationEntry(BlockState origin, BlockState result, BlockState altResult) {
+                                                                            ^
+  symbol:   class BlockState
+  location: class WorldTransmutationEntry
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerKnowledgeChangeEvent.java:4: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerKnowledgeChangeEvent.java:19: error: cannot find symbol
+	public PlayerKnowledgeChangeEvent(@NotNull Player player) {
+	                                           ^
+  symbol:   class Player
+  location: class PlayerKnowledgeChangeEvent
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptCondenserSetEvent.java:4: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptCondenserSetEvent.java:19: error: cannot find symbol
+	private final Player player;
+	              ^
+  symbol:   class Player
+  location: class PlayerAttemptCondenserSetEvent
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptCondenserSetEvent.java:23: error: cannot find symbol
+	public PlayerAttemptCondenserSetEvent(@NotNull Player entityPlayer, @NotNull ItemInfo sourceInfo, @NotNull ItemInfo reducedInfo) {
+	                                               ^
+  symbol:   class Player
+  location: class PlayerAttemptCondenserSetEvent
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptCondenserSetEvent.java:33: error: cannot find symbol
+	public Player getPlayer() {
+	       ^
+  symbol:   class Player
+  location: class PlayerAttemptCondenserSetEvent
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptLearnEvent.java:4: error: package net.minecraft.world.entity.player does not exist
+import net.minecraft.world.entity.player.Player;
+                                        ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptLearnEvent.java:19: error: cannot find symbol
+	private final Player player;
+	              ^
+  symbol:   class Player
+  location: class PlayerAttemptLearnEvent
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptLearnEvent.java:23: error: cannot find symbol
+	public PlayerAttemptLearnEvent(@NotNull Player player, @NotNull ItemInfo sourceInfo, @NotNull ItemInfo reducedInfo) {
+	                                        ^
+  symbol:   class Player
+  location: class PlayerAttemptLearnEvent
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerAttemptLearnEvent.java:33: error: cannot find symbol
+	public Player getPlayer() {
+	       ^
+  symbol:   class Player
+  location: class PlayerAttemptLearnEvent
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:24: error: cannot find symbol
+	public static final Capability<IEmcStorage> EMC_STORAGE_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                     ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:24: error: cannot find symbol
+	public static final Capability<IEmcStorage> EMC_STORAGE_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                               ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:29: error: cannot find symbol
+	public static final Capability<IAlchBagProvider> ALCH_BAG_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                       ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:29: error: cannot find symbol
+	public static final Capability<IAlchBagProvider> ALCH_BAG_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                 ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:34: error: cannot find symbol
+	public static final Capability<IKnowledgeProvider> KNOWLEDGE_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                          ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:34: error: cannot find symbol
+	public static final Capability<IKnowledgeProvider> KNOWLEDGE_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                    ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:39: error: cannot find symbol
+	public static final Capability<IAlchBagItem> ALCH_BAG_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                        ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:39: error: cannot find symbol
+	public static final Capability<IAlchBagItem> ALCH_BAG_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                  ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:44: error: cannot find symbol
+	public static final Capability<IAlchChestItem> ALCH_CHEST_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                            ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:44: error: cannot find symbol
+	public static final Capability<IAlchChestItem> ALCH_CHEST_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                      ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:49: error: cannot find symbol
+	public static final Capability<IExtraFunction> EXTRA_FUNCTION_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:49: error: cannot find symbol
+	public static final Capability<IExtraFunction> EXTRA_FUNCTION_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                          ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:54: error: cannot find symbol
+	public static final Capability<IItemCharge> CHARGE_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                     ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:54: error: cannot find symbol
+	public static final Capability<IItemCharge> CHARGE_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                               ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:59: error: cannot find symbol
+	public static final Capability<IItemEmcHolder> EMC_HOLDER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                            ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:59: error: cannot find symbol
+	public static final Capability<IItemEmcHolder> EMC_HOLDER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                      ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:64: error: cannot find symbol
+	public static final Capability<IModeChanger> MODE_CHANGER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                            ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:64: error: cannot find symbol
+	public static final Capability<IModeChanger> MODE_CHANGER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                      ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:69: error: cannot find symbol
+	public static final Capability<IPedestalItem> PEDESTAL_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                         ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:69: error: cannot find symbol
+	public static final Capability<IPedestalItem> PEDESTAL_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                   ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:74: error: cannot find symbol
+	public static final Capability<IProjectileShooter> PROJECTILE_SHOOTER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                        ^
+  symbol:   variable CapabilityManager
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/PECapabilities.java:74: error: cannot find symbol
+	public static final Capability<IProjectileShooter> PROJECTILE_SHOOTER_ITEM_CAPABILITY = CapabilityManager.get(new CapabilityToken<>(){});
+	                                                                                                                  ^
+  symbol:   class CapabilityToken
+  location: class PECapabilities
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:62: error: cannot find symbol
+				player.level().playSound(null, player.getX(), player.getY(), player.getZ(), PESounds.UNCHARGE.get(), SoundSource.PLAYERS, 1.0F,
+				                                                                                                     ^
+  symbol:   variable SoundSource
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/capabilities/item/IItemCharge.java:68: error: cannot find symbol
+			player.level().playSound(null, player.getX(), player.getY(), player.getZ(), PESounds.CHARGE.get(), SoundSource.PLAYERS, 1.0F,
+			                                                                                                   ^
+  symbol:   variable SoundSource
+  location: interface IItemCharge
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:72: error: cannot find symbol
+		Item item = ForgeRegistries.ITEMS.getValue(stack.getResourceLocation());
+		^
+  symbol:   class Item
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:72: error: package ForgeRegistries does not exist
+		Item item = ForgeRegistries.ITEMS.getValue(stack.getResourceLocation());
+		                           ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:88: error: cannot find symbol
+		if (nbt.contains("item", Tag.TAG_STRING)) {
+		                         ^
+  symbol:   variable Tag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:89: error: cannot find symbol
+			ResourceLocation registryName = ResourceLocation.tryParse(nbt.getString("item"));
+			^
+  symbol:   class ResourceLocation
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:89: error: cannot find symbol
+			ResourceLocation registryName = ResourceLocation.tryParse(nbt.getString("item"));
+			                                ^
+  symbol:   variable ResourceLocation
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:93: error: cannot find symbol
+			Item item = ForgeRegistries.ITEMS.getValue(registryName);
+			^
+  symbol:   class Item
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:93: error: package ForgeRegistries does not exist
+			Item item = ForgeRegistries.ITEMS.getValue(registryName);
+			                           ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:97: error: cannot find symbol
+			if (nbt.contains("nbt", Tag.TAG_COMPOUND)) {
+			                        ^
+  symbol:   variable Tag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:148: error: cannot find symbol
+		ItemStack stack = new ItemStack(item);
+		^
+  symbol:   class ItemStack
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:148: error: cannot find symbol
+		ItemStack stack = new ItemStack(item);
+		                      ^
+  symbol:   class ItemStack
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:149: error: cannot find symbol
+		CompoundTag nbt = getNBT();
+		^
+  symbol:   class CompoundTag
+  location: class ItemInfo
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/ItemInfo.java:196: error: package ForgeRegistries does not exist
+		return ForgeRegistries.ITEMS.getKey(item);
+		                      ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:103: error: cannot find symbol
+			return registry.getTag(TagKey.create(registry.key(), getResourceLocation())).map(Either::left);
+			                       ^
+  symbol:   variable TagKey
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:114: error: cannot find symbol
+			ITagManager<? extends TYPE> tags = registry.tags();
+			^
+  symbol:   class ITagManager
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:116: error: cannot find symbol
+				return Optional.of(Either.right(tags.getTag((TagKey) tags.createTagKey(getResourceLocation()))));
+				                                             ^
+  symbol:   class TagKey
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:131: error: cannot find symbol
+		getTag().ifPresent(tag -> tag.map(t -> t.stream().map(Holder::value), ITag::stream)
+		                                                      ^
+  symbol:   variable Holder
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/AbstractNSSTag.java:131: error: cannot find symbol
+		getTag().ifPresent(tag -> tag.map(t -> t.stream().map(Holder::value), ITag::stream)
+		                                                                      ^
+  symbol:   variable ITag
+  location: class AbstractNSSTag<TYPE>
+  where TYPE is a type-variable:
+    TYPE extends Object declared in class AbstractNSSTag
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:40: error: cannot find symbol
+			if (stack.getOrCreateTag().equals(new ItemStack(stack.getItem()).getTag())) {
+			                                      ^
+  symbol:   class ItemStack
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:61: error: cannot find symbol
+		Item item = itemProvider.asItem();
+		^
+  symbol:   class Item
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:62: error: cannot find symbol
+		if (item == Items.AIR) {
+		            ^
+  symbol:   variable Items
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:65: error: cannot find symbol
+		ResourceLocation registryName = ForgeRegistries.ITEMS.getKey(item);
+		^
+  symbol:   class ResourceLocation
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:65: error: package ForgeRegistries does not exist
+		ResourceLocation registryName = ForgeRegistries.ITEMS.getKey(item);
+		                                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSItem.java:126: error: cannot find symbol
+		return getTag(ForgeRegistries.ITEMS);
+		              ^
+  symbol:   variable ForgeRegistries
+  location: class NSSItem
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:157: error: cannot find symbol
+		setChanged();
+		^
+  symbol:   method setChanged()
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:160: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:162: error: cannot find symbol
+		super.saveAdditional(tag);
+		^
+  symbol:   variable super
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:169: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:171: error: cannot find symbol
+		super.load(tag);
+		^
+  symbol:   variable super
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:180: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:185: error: cannot find symbol
+				emcStorageCapability = LazyOptional.of(() -> this);
+				                       ^
+  symbol:   variable LazyOptional
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:189: error: cannot find symbol
+		return super.getCapability(cap, side);
+		       ^
+  symbol:   variable super
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:192: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/block_entity/BaseEmcBlockEntity.java:194: error: cannot find symbol
+		super.invalidateCaps();
+		^
+  symbol:   variable super
+  location: class BaseEmcBlockEntity
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:23: error: cannot find symbol
+		return RegistryObject.create(new ResourceLocation(ProjectEAPI.PROJECTE_MODID, name), ForgeRegistries.SOUND_EVENTS);
+		                                 ^
+  symbol:   class ResourceLocation
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:23: error: cannot find symbol
+		return RegistryObject.create(new ResourceLocation(ProjectEAPI.PROJECTE_MODID, name), ForgeRegistries.SOUND_EVENTS);
+		                                                                                     ^
+  symbol:   variable ForgeRegistries
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/PESounds.java:23: error: cannot find symbol
+		return RegistryObject.create(new ResourceLocation(ProjectEAPI.PROJECTE_MODID, name), ForgeRegistries.SOUND_EVENTS);
+		       ^
+  symbol:   variable RegistryObject
+  location: class PESounds
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:49: error: cannot find symbol
+		if (fluid == Fluids.EMPTY) {
+		             ^
+  symbol:   variable Fluids
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:52: error: cannot find symbol
+		ResourceLocation registryName = ForgeRegistries.FLUIDS.getKey(fluid);
+		^
+  symbol:   class ResourceLocation
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:52: error: package ForgeRegistries does not exist
+		ResourceLocation registryName = ForgeRegistries.FLUIDS.getKey(fluid);
+		                                               ^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/nss/NSSFluid.java:112: error: cannot find symbol
+		return getTag(ForgeRegistries.FLUIDS);
+		              ^
+  symbol:   variable ForgeRegistries
+  location: class NSSFluid
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilder.java:20: error: types CustomConversionNSSHelper<BUILDER> and CustomConversionNSSHelper<BUILDER> are incompatible;
+public class CustomConversionBuilder implements CustomConversionBuilderNSSHelper {
+       ^
+  class CustomConversionBuilder inherits unrelated defaults for conversion(Fluid) from types CustomConversionNSSHelper and CustomConversionNSSHelper
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilder.java:16: error: types ConversionBuilderNSSHelper<BUILDER#1> and ConversionBuilderNSSHelper<BUILDER#1> are incompatible;
+public class ConversionBuilder<BUILDER extends ConversionBuilder<BUILDER>> implements ConversionBuilderNSSHelper<BUILDER> {
+       ^
+  class ConversionBuilder<BUILDER#2> inherits unrelated defaults for ingredient(Fluid) from types ConversionBuilderNSSHelper and ConversionBuilderNSSHelper
+  where BUILDER#1,BUILDER#2 are type-variables:
+    BUILDER#1 extends ConversionBuilder<BUILDER#1> declared in interface ConversionBuilderNSSHelper
+    BUILDER#2 extends ConversionBuilder<BUILDER#2> declared in class ConversionBuilder
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilder.java:215: error: types ConversionBuilderNSSHelper<BUILDER> and ConversionBuilderNSSHelper<BUILDER> are incompatible;
+	public class FixedValueConversionBuilder extends ConversionBuilder<FixedValueConversionBuilder> {
+	       ^
+  class CustomConversionBuilder.FixedValueConversionBuilder inherits unrelated defaults for ingredient(Fluid) from types ConversionBuilderNSSHelper and ConversionBuilderNSSHelper
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:24: error: types CustomConversionBuilderNSSHelper and CustomConversionBuilderNSSHelper are incompatible;
+interface CustomConversionBuilderNSSHelper extends CustomConversionNSSHelper<FixedValueConversionBuilder> {
+^
+  interface CustomConversionBuilderNSSHelper inherits abstract and default for after(Fluid) from types CustomConversionBuilderNSSHelper and CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:322: error: name clash: interface CustomConversionBuilderNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default CustomConversionBuilder before(String fake, long emc) {
+	                                ^
+  first method:  before(Fluid,long) in CustomConversionBuilderNSSHelper
+  second method: before(NormalizedSimpleStack,long) in CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:331: error: name clash: interface CustomConversionBuilderNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default CustomConversionBuilder before(String fake) {
+	                                ^
+  first method:  before(Fluid) in CustomConversionBuilderNSSHelper
+  second method: before(NormalizedSimpleStack) in CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:341: error: name clash: interface CustomConversionBuilderNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default CustomConversionBuilder after(String fake, long emc) {
+	                                ^
+  first method:  after(Fluid,long) in CustomConversionBuilderNSSHelper
+  second method: after(NormalizedSimpleStack,long) in CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionBuilderNSSHelper.java:350: error: name clash: interface CustomConversionBuilderNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default CustomConversionBuilder after(String fake) {
+	                                ^
+  first method:  after(Fluid) in CustomConversionBuilderNSSHelper
+  second method: after(NormalizedSimpleStack) in CustomConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:25: error: types CustomConversionNSSHelper<BUILDER> and CustomConversionNSSHelper<BUILDER> are incompatible;
+interface CustomConversionNSSHelper<BUILDER extends ConversionBuilder<BUILDER>> {
+^
+  interface CustomConversionNSSHelper<BUILDER> inherits abstract and default for conversion(Fluid,int) from types CustomConversionNSSHelper and CustomConversionNSSHelper
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:153: error: name clash: interface CustomConversionNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default BUILDER conversion(String fake) {
+	                ^
+  first method:  conversion(Fluid) in CustomConversionNSSHelper
+  second method: conversion(NormalizedSimpleStack) in CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionNSSHelper.java:163: error: name clash: interface CustomConversionNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default BUILDER conversion(String fake, int amount) {
+	                ^
+  first method:  conversion(Fluid,int) in CustomConversionNSSHelper
+  second method: conversion(NormalizedSimpleStack,int) in CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:23: error: types ConversionBuilderNSSHelper<BUILDER> and ConversionBuilderNSSHelper<BUILDER> are incompatible;
+interface ConversionBuilderNSSHelper<BUILDER extends ConversionBuilder<BUILDER>> {
+^
+  interface ConversionBuilderNSSHelper<BUILDER> inherits abstract and default for ingredient(Fluid,int) from types ConversionBuilderNSSHelper and ConversionBuilderNSSHelper
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:151: error: name clash: interface ConversionBuilderNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default BUILDER ingredient(String fake) {
+	                ^
+  first method:  ingredient(Fluid) in ConversionBuilderNSSHelper
+  second method: ingredient(NormalizedSimpleStack) in ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionBuilderNSSHelper.java:161: error: name clash: interface ConversionBuilderNSSHelper has two methods with the same erasure, yet neither overrides the other
+	default BUILDER ingredient(String fake, int amount) {
+	                ^
+  first method:  ingredient(Fluid,int) in ConversionBuilderNSSHelper
+  second method: ingredient(NormalizedSimpleStack,int) in ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionGroupBuilder.java:17: error: types CustomConversionNSSHelper<BUILDER> and CustomConversionNSSHelper<BUILDER> are incompatible;
+public class ConversionGroupBuilder implements CustomConversionNSSHelper<GroupConversionBuilder> {
+       ^
+  class ConversionGroupBuilder inherits unrelated defaults for conversion(Fluid) from types CustomConversionNSSHelper and CustomConversionNSSHelper
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface CustomConversionNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/ConversionGroupBuilder.java:79: error: types ConversionBuilderNSSHelper<BUILDER> and ConversionBuilderNSSHelper<BUILDER> are incompatible;
+	public class GroupConversionBuilder extends ConversionBuilder<GroupConversionBuilder> {
+	       ^
+  class ConversionGroupBuilder.GroupConversionBuilder inherits unrelated defaults for ingredient(Fluid) from types ConversionBuilderNSSHelper and ConversionBuilderNSSHelper
+  where BUILDER is a type-variable:
+    BUILDER extends ConversionBuilder<BUILDER> declared in interface ConversionBuilderNSSHelper
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:31: error: cannot find symbol
+		this.outputFolder = output.getOutputFolder(Target.DATA_PACK);
+		                                           ^
+  symbol:   variable Target
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:35: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:43: error: cannot find symbol
+			for (Map.Entry<ResourceLocation, CustomConversionBuilder> entry : customConversions.entrySet()) {
+			               ^
+  symbol:   class ResourceLocation
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:44: error: cannot find symbol
+				ResourceLocation customConversion = entry.getKey();
+				^
+  symbol:   class ResourceLocation
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:46: error: cannot find symbol
+				futures.add(DataProvider.saveStable(output, entry.getValue().serialize(), path));
+				            ^
+  symbol:   variable DataProvider
+  location: class CustomConversionProvider
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/data/CustomConversionProvider.java:76: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:13: error: types IEMCProxy and IEMCProxy are incompatible;
+public interface IEMCProxy {
+       ^
+  interface IEMCProxy inherits unrelated defaults for getValue(ItemStack) from types IEMCProxy and IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:48: error: cannot find symbol
+		return Objects.requireNonNull(item) != Items.AIR && hasValue(ItemInfo.fromItem(item));
+		                                       ^
+  symbol:   variable Items
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/proxy/IEMCProxy.java:112: error: cannot find symbol
+		return Objects.requireNonNull(item) == Items.AIR ? 0 : getValue(ItemInfo.fromItem(item));
+		                                       ^
+  symbol:   variable Items
+  location: interface IEMCProxy
+/home/void/ProjectE-MOTUR911/src/api/java/moze_intel/projecte/api/event/PlayerKnowledgeChangeEvent.java:19: error: recursive constructor invocation
+	public PlayerKnowledgeChangeEvent(@NotNull Player player) {
+	       ^
+499 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileApiJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileApiJava'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:148)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:282)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:146)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:134)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:199)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:78)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler error output for details.
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:57)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:39)
+	at org.gradle.api.internal.tasks.compile.daemon.AbstractIsolatedCompilerWorkerExecutor$CompilerWorkAction.execute(AbstractIsolatedCompilerWorkerExecutor.java:78)
+	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:63)
+	at org.gradle.workers.internal.AbstractClassLoaderWorker$1.create(AbstractClassLoaderWorker.java:54)
+	at org.gradle.workers.internal.AbstractClassLoaderWorker$1.create(AbstractClassLoaderWorker.java:48)
+	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:100)
+	at org.gradle.workers.internal.AbstractClassLoaderWorker.executeInClassLoader(AbstractClassLoaderWorker.java:48)
+	at org.gradle.workers.internal.FlatClassLoaderWorker.run(FlatClassLoaderWorker.java:32)
+	at org.gradle.workers.internal.FlatClassLoaderWorker.run(FlatClassLoaderWorker.java:22)
+	at org.gradle.workers.internal.WorkerDaemonServer.run(WorkerDaemonServer.java:96)
+	at org.gradle.workers.internal.WorkerDaemonServer.run(WorkerDaemonServer.java:65)
+	at org.gradle.process.internal.worker.request.WorkerAction$1.call(WorkerAction.java:138)
+	at org.gradle.process.internal.worker.child.WorkerLogEventListener.withWorkerLoggingProtocol(WorkerLogEventListener.java:41)
+	at org.gradle.process.internal.worker.request.WorkerAction.lambda$run$0(WorkerAction.java:135)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.process.internal.worker.request.WorkerAction.run(WorkerAction.java:127)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:36)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:24)
+	at org.gradle.internal.remote.internal.hub.MessageHubBackedObjectConnection$DispatchWrapper.dispatch(MessageHubBackedObjectConnection.java:182)
+	at org.gradle.internal.remote.internal.hub.MessageHubBackedObjectConnection$DispatchWrapper.dispatch(MessageHubBackedObjectConnection.java:164)
+	at org.gradle.internal.remote.internal.hub.MessageHub$Handler.run(MessageHub.java:414)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 7s
+2 actionable tasks: 2 executed

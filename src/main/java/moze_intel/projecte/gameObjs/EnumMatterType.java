@@ -17,7 +17,8 @@ import org.jetbrains.annotations.Nullable;
 
 public enum EnumMatterType implements StringRepresentable, Tier {
 	DARK_MATTER("dark_matter", 3, 14, 12, 4, PETags.Blocks.NEEDS_DARK_MATTER_TOOL, Tiers.NETHERITE, PECore.rl("red_matter"), MapColor.COLOR_BLACK),
-	RED_MATTER("red_matter", 4, 16, 14, 5, PETags.Blocks.NEEDS_RED_MATTER_TOOL, DARK_MATTER, null, MapColor.COLOR_RED);
+	RED_MATTER("red_matter", 4, 16, 14, 5, PETags.Blocks.NEEDS_RED_MATTER_TOOL, DARK_MATTER, PECore.rl("yellow_matter"), MapColor.COLOR_RED),
+	YELLOW_MATTER("yellow_matter", 5, 19, 17, 6, PETags.Blocks.NEEDS_YELLOW_MATTER_TOOL, RED_MATTER, null, MapColor.COLOR_YELLOW);
 
 	private final String name;
 	private final float attackDamage;

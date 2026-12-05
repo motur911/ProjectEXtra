@@ -48,6 +48,7 @@ import moze_intel.projecte.gameObjs.items.tools.PEShears;
 import moze_intel.projecte.gameObjs.items.tools.PEShovel;
 import moze_intel.projecte.gameObjs.items.tools.PESword;
 import moze_intel.projecte.gameObjs.items.tools.RedMatterSword;
+import moze_intel.projecte.gameObjs.items.tools.YellowMatterSword;
 import moze_intel.projecte.gameObjs.registration.impl.ItemDeferredRegister;
 import moze_intel.projecte.gameObjs.registration.impl.ItemRegistryObject;
 import moze_intel.projecte.utils.text.PELang;
@@ -95,6 +96,7 @@ public class PEItems {
 	public static final ItemRegistryObject<AlchemicalFuel> AETERNALIS_FUEL = registerAlchemicalFuel(EnumFuelType.AETERNALIS_FUEL);
 	public static final ItemRegistryObject<Item> DARK_MATTER = ITEMS.registerFireImmune("dark_matter");
 	public static final ItemRegistryObject<Item> RED_MATTER = ITEMS.registerFireImmune("red_matter");
+	public static final ItemRegistryObject<Item> YELLOW_MATTER = ITEMS.registerFireImmune("yellow_matter");
 
 	public static final ItemRegistryObject<PEPickaxe> DARK_MATTER_PICKAXE = ITEMS.registerNoStackFireImmune("dm_pick", properties -> new PEPickaxe(EnumMatterType.DARK_MATTER, 2, properties));
 	public static final ItemRegistryObject<PEAxe> DARK_MATTER_AXE = ITEMS.registerNoStackFireImmune("dm_axe", properties -> new PEAxe(EnumMatterType.DARK_MATTER, 2, properties));
@@ -113,6 +115,16 @@ public class PEItems {
 	public static final ItemRegistryObject<PEHammer> RED_MATTER_HAMMER = ITEMS.registerNoStackFireImmune("rm_hammer", properties -> new PEHammer(EnumMatterType.RED_MATTER, 3, properties));
 	public static final ItemRegistryObject<PEKatar> RED_MATTER_KATAR = ITEMS.registerNoStackFireImmune("rm_katar", properties -> new PEKatar(EnumMatterType.RED_MATTER, 4, properties));
 	public static final ItemRegistryObject<PEMorningStar> RED_MATTER_MORNING_STAR = ITEMS.registerNoStackFireImmune("rm_morning_star", properties -> new PEMorningStar(EnumMatterType.RED_MATTER, 4, properties));
+	
+	public static final ItemRegistryObject<PEPickaxe> YELLOW_MATTER_PICKAXE = ITEMS.registerNoStackFireImmune("ym_pick", properties -> new PEPickaxe(EnumMatterType.YELLOW_MATTER, 3, properties));
+	public static final ItemRegistryObject<PEAxe> YELLOW_MATTER_AXE = ITEMS.registerNoStackFireImmune("ym_axe", properties -> new PEAxe(EnumMatterType.YELLOW_MATTER, 3, properties));
+	public static final ItemRegistryObject<PEShovel> YELLOW_MATTER_SHOVEL = ITEMS.registerNoStackFireImmune("ym_shovel", properties -> new PEShovel(EnumMatterType.YELLOW_MATTER, 3, properties));
+	public static final ItemRegistryObject<YellowMatterSword> YELLOW_MATTER_SWORD = ITEMS.registerNoStackFireImmune("ym_sword", YellowMatterSword::new);
+	public static final ItemRegistryObject<PEHoe> YELLOW_MATTER_HOE = ITEMS.registerNoStackFireImmune("ym_hoe", properties -> new PEHoe(EnumMatterType.RED_MATTER, 3, properties));
+	public static final ItemRegistryObject<PEShears> YELLOW_MATTER_SHEARS = ITEMS.registerNoStackFireImmune("ym_shears", properties -> new PEShears(EnumMatterType.YELLOW_MATTER, 3, properties));
+	public static final ItemRegistryObject<PEHammer> YELLOW_MATTER_HAMMER = ITEMS.registerNoStackFireImmune("ym_hammer", properties -> new PEHammer(EnumMatterType.YELLOW_MATTER, 3, properties));
+	public static final ItemRegistryObject<PEKatar> YELLOW_MATTER_KATAR = ITEMS.registerNoStackFireImmune("ym_katar", properties -> new PEKatar(EnumMatterType.YELLOW_MATTER, 4, properties));
+	public static final ItemRegistryObject<PEMorningStar> YELLOW_MATTER_MORNING_STAR = ITEMS.registerNoStackFireImmune("ym_morning_star", properties -> new PEMorningStar(EnumMatterType.YELLOW_MATTER, 4, properties));
 
 	public static final ItemRegistryObject<DMArmor> DARK_MATTER_HELMET = ITEMS.registerNoStackFireImmune("dm_helmet", properties -> new DMArmor(ArmorItem.Type.HELMET, properties));
 	public static final ItemRegistryObject<DMArmor> DARK_MATTER_CHESTPLATE = ITEMS.registerNoStackFireImmune("dm_chestplate", properties -> new DMArmor(ArmorItem.Type.CHESTPLATE, properties));

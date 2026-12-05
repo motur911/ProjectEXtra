@@ -40,17 +40,7 @@ public class PEShears extends ShearsItem implements IItemCharge, IBarHelper {
 
 	@Override
 	public boolean isEnchantable(@NotNull ItemStack stack) {
-		return false;
-	}
-
-	@Override
-	public boolean isBookEnchantable(ItemStack stack, ItemStack book) {
-		return false;
-	}
-
-	@Override
-	public boolean canApplyAtEnchantingTable(ItemStack stack, Enchantment enchantment) {
-		return false;
+		return true;
 	}
 
 	@Override
@@ -66,6 +56,11 @@ public class PEShears extends ShearsItem implements IItemCharge, IBarHelper {
 	@Override
 	public float getWidthForBar(ItemStack stack) {
 		return 1 - getChargePercent(stack);
+	}
+	
+	@Override
+	public int getEnchantmentValue() {
+		return 17;
 	}
 
 	@Override

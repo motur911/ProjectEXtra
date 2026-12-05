@@ -9,6 +9,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.ArmorMaterial;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.enchantment.Enchantment;
 import org.jetbrains.annotations.NotNull;
 
 public class DMArmor extends PEArmor {
@@ -63,7 +64,7 @@ public class DMArmor extends PEArmor {
 
 		@Override
 		public int getEnchantmentValue() {
-			return 0;
+			return 17;
 		}
 
 		@NotNull
