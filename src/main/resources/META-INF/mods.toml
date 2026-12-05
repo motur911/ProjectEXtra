@@ -4,12 +4,12 @@ issueTrackerURL="https://github.com/motur911/ProjectEXtra/issues/"
 license="MIT"
 
 [[mods]]
-  modId="projectextra"
+  modId="projecte"
   version="0.1"
   displayName="ProjectEXtra"
   updateJSONURL="https://raw.githubusercontent.com"
   displayURL="https://github.com/motur911/ProjectEXtra/"
-  logoFile="logo.png"
+  logoFile="logo.gif"
   authors="MOTUR911"
   credits="EE2 creator - x3n0ph0b3, EE2 GUI Textures - MidnightLightning, Former Texture Artist - Magic Banana, Original ProjectE Authors - SinKillerJ, MaPePeR, williewillus, Lilylicious, pupnewfster"
   description='''A fork of ProjectE - by MOTUR911.'''

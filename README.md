@@ -1,65 +1,44 @@
-![](/src/main/resources/assets/projecte/logo.png?raw=true)
+# Repository for ProjectEXtra - the new fork of sinkillerj's ProjectE
 
-Repository for ProjectE, a complete rewrite of EE2 (Equivalent Exchange 2) for modern Minecraft versions. Transmutation tables, collectors, condensers, flying rings, and all the other trinkets you love are here.
+Note: do not contact developers of ProjectE with issues on this project. Report issues on: https://github.com/motur911/ProjectEXtra/issues
 
-Discover powerful alchemical tools, items, and devices. Break down unwanted items into EMC (Energy-Matter Covalence) and use that EMC to create new items.
-
-
-# I found a bug
-Bugs can be reported at: https://github.com/sinkillerj/ProjectE/issues
-
-Please try the latest release build before reporting, be sure to also include any logs or steps to reproduce you may have, as well as your Forge version, and whether or not you are using a third party loader such as Cauldron. When submitting logs please use a service such as Pastebin, do not paste the log directly into the issue.
+This is ProjectEXtra - a fork of ProjectE focusing on updating the 1.20.1 version of the mod with new features.
+Everyone is welcome to contribute and suggest changes in the mod.
 
 # Downloads
-https://www.curseforge.com/minecraft/mc-mods/projecte/files
+Soon
 
-# Support Development
-![](/patreon.png?raw=true)
+# Huge thanks to:
 
-We accept donations via Patreon, visit the team members section to learn more.
+SinKillerJ - For making the project open source:
 
-# Join the Conversation
-
-Discord: https://discord.gg/fkpxV5Z
-
-# Current Team Members
-Members actively working on ProjectE.
-
-SinKillerJ - Head of Alchemical Studies - Main Project & Community Lead:
-
+* GitHub Sponsors: https://github.com/sponsors/sinkillerj
 * Twitter: https://twitter.com/sinkillerj
 * Patreon: https://www.patreon.com/sinkillerj
 
-pupnewfster - Rising Superstar - Current Lead of New Version Ports
+pupnewfster:
 
 * Twitter: https://twitter.com/pupnewfster
 * GitHub Sponsors: https://github.com/sponsors/pupnewfster
 * Ko-fi: https://ko-fi.com/pupnewfster
 * Patreon: https://www.patreon.com/pupnewfster
 
-MaPePeR(Blubberbub) - Alchemical Value Archivist - Lead EMC Mapper Developer: 
+MaPePeR(Blubberbub): 
 
 * Twitter: https://twitter.com/Blubb3rbub
 
-Lilylicious - Lady of Little Big Things - Assistant Developer:
+Lilylicious:
 
 * Twitter: https://twitter.com/Lilyliciously
 
-# Emeritus (Retired Team Members)
-Members that have retired from their role, but are welcome to return and contribute further.
+MozeIntel: https://twitter.com/Moze_Intel
 
-MozeIntel - Original lead developer: https://twitter.com/Moze_Intel
+Williewillus: https://twitter.com/williewillus
 
-Williewillus - Maintainer, 1.8.x-1.13.x: https://twitter.com/williewillus
+Magic Banana: https://twitter.com/Magic_Banana_
 
-# Former Team Members
-Members that are no longer part of the team.
+Kolatra: https://twitter.com/ItsKolatra
 
-Magic Banana - Former texture artist: https://twitter.com/Magic_Banana_
-
-Kolatra - Former collaborator: https://twitter.com/ItsKolatra
-
-# Thanks To
-x3n0ph0b3 - EE2 creator, Allowed use of EE2 assets: https://twitter.com/x3n0ph0b3x
+x3n0ph0b3 - EE2 creator: https://twitter.com/x3n0ph0b3x
 
 MidnightLightning - EE2 GUI Textures: https://github.com/MidnightLightning
